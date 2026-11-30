@@ -1,8 +1,8 @@
 class Bristlenose < Formula
   desc "User-research transcription and quote extraction engine"
   homepage "https://github.com/cassiocassio/bristlenose"
-  url "https://files.pythonhosted.org/packages/95/42/d41a99b75a23842dc7e3e5b5722a83a41e9b5b621c828a9dc8d9b1d4f225/bristlenose-0.48.0.tar.gz"
-  sha256 "b4b48cabc78a2116a1c32fdd9b76a15020ff3d7f3538edd8938371bb05fb357d"
+  url "https://files.pythonhosted.org/packages/50/af/43fafbc073ef0e75d61b6322f2c2bd1e26336662e046b69be5dfd8f4940d/bristlenose-0.49.0.tar.gz"
+  sha256 "d25369a60b7d642cdc1f3eaa3262f1f59554d5f7a7b9da9aab35875db4e99292"
   license "AGPL-3.0-only"
 
   depends_on "ffmpeg"
